@@ -1,18 +1,18 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_aud",NAME="audio_0",DEFAULT=YES,LANGUAGE="fra",URI="https://equidia-racing7-p31-cdn.hexaglobe.net/035a9f6b6ce369168f87df2fd3a02623/6b327be1/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_audio_french.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_aud",NAME="audio_0",DEFAULT=YES,LANGUAGE="fra",URI="https://equidia-racing7-p28-cdn.hexaglobe.net/22e26f8fb7eb3f7de66abce056b3eed4/6b32b41f/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_audio_french.m3u8"
 #EXT-X-STREAM-INF:BANDWIDTH=2820400,RESOLUTION=1920x1080,AUDIO="group_aud"
-https://equidia-racing7-p31-cdn.hexaglobe.net/035a9f6b6ce369168f87df2fd3a02623/6b327be1/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_1080p.m3u8
+https://equidia-racing7-p28-cdn.hexaglobe.net/22e26f8fb7eb3f7de66abce056b3eed4/6b32b41f/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_1080p.m3u8
 
 #EXT-X-STREAM-INF:BANDWIDTH=2270400,RESOLUTION=1280x720,AUDIO="group_aud"
-https://equidia-racing7-p31-cdn.hexaglobe.net/035a9f6b6ce369168f87df2fd3a02623/6b327be1/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_720p.m3u8
+https://equidia-racing7-p28-cdn.hexaglobe.net/22e26f8fb7eb3f7de66abce056b3eed4/6b32b41f/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_720p.m3u8
 
 #EXT-X-STREAM-INF:BANDWIDTH=1390400,RESOLUTION=848x480,AUDIO="group_aud"
-https://equidia-racing7-p31-cdn.hexaglobe.net/035a9f6b6ce369168f87df2fd3a02623/6b327be1/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_480p.m3u8
+https://equidia-racing7-p28-cdn.hexaglobe.net/22e26f8fb7eb3f7de66abce056b3eed4/6b32b41f/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_480p.m3u8
 
 #EXT-X-STREAM-INF:BANDWIDTH=730400,RESOLUTION=432x240,AUDIO="group_aud"
-https://equidia-racing7-p31-cdn.hexaglobe.net/035a9f6b6ce369168f87df2fd3a02623/6b327be1/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_240p.m3u8
+https://equidia-racing7-p28-cdn.hexaglobe.net/22e26f8fb7eb3f7de66abce056b3eed4/6b32b41f/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_240p.m3u8
 
 #EXT-X-STREAM-INF:BANDWIDTH=400400,RESOLUTION=256x144,AUDIO="group_aud"
-https://equidia-racing7-p31-cdn.hexaglobe.net/035a9f6b6ce369168f87df2fd3a02623/6b327be1/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_144p.m3u8
+https://equidia-racing7-p28-cdn.hexaglobe.net/22e26f8fb7eb3f7de66abce056b3eed4/6b32b41f/equidia/equidia-mobileapp-ios-1/eqdracing7pri_fre.smil//slot07_144p.m3u8
 
